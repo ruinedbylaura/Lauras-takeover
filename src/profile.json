@@ -1,0 +1,20 @@
+{
+	"name": "Laura's Bot",
+	"url": "https://twitter.com/ruinedbylaura",
+	"description": "This bot is a dumb clickslut and gave up their account for the perfect Princess @ruinedbylaura ~💋💕",
+	"location": "under Laura's feet",
+	"useRandomDescriptions": false,
+	"descriptions": [
+		"Custom description 1",
+		"Custom description 2",
+		"Custom description 3"
+	],
+	"includePaddedCountInName": true,
+	"tweets": [
+		{
+			"text": "This is a test tweet",
+			"image": "test.png"
+		}
+	],
+	"retweetIds": [2022459515137069451]
+}
